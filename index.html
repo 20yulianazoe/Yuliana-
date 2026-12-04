@@ -1,0 +1,463 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>El Pericón - Planta Medicinal</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #344638;
+    background: linear-gradient(135deg,
+    #d9edcf, #fff3ce, #c5dfc1);
+    background-attachment: fixed;
+}
+
+/* ENCABEZADO CON IMAGEN DE FONDO */
+
+header {
+    max-width: 1000px;
+    margin: 0 auto 30px;
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+    border-radius: 30px;
+
+    background:
+    linear-gradient(
+        rgba(30,65,37,0.55),
+        rgba(30,65,37,0.65)
+    ),
+    url("https://images.unsplash.com/photo-1490750967868-88aa4486c946")
+    center/cover no-repeat;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 43px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 5px #263d29;
+}
+
+header p {
+    font-size: 18px;
+    text-shadow: 1px 1px 4px #263d29;
+}
+
+/* CONTENEDOR */
+
+.contenedor {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* RECUADROS TRANSLUCIDOS */
+
+.tarjeta {
+    background: rgba(255,255,255,0.60);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.8);
+    border-radius: 25px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(54,90,53,0.13);
+}
+
+h2 {
+    color: #54834c;
+    border-bottom: 2px solid #c6dcae;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #8c9c48;
+}
+
+p, li {
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.nombre {
+    text-align: center;
+    color: #b18429;
+    font-size: 23px;
+    font-style: italic;
+}
+
+/* IMAGEN */
+
+.imagen {
+    text-align: center;
+}
+
+.imagen img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 22px;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+/* RECUADROS INTERIORES */
+
+.destacado {
+    background: rgba(224,239,207,0.8);
+    border-radius: 16px;
+    padding: 16px;
+    margin-top: 15px;
+}
+
+.alerta {
+    background: rgba(255,229,190,0.8);
+    border-radius: 16px;
+    padding: 16px;
+    margin-top: 15px;
+    border-left: 5px solid #d59b42;
+}
+
+/* FORMULARIO */
+
+textarea {
+    width: 100%;
+    min-height: 130px;
+    padding: 15px;
+    border: 2px solid #c5d9b8;
+    border-radius: 15px;
+    font-size: 16px;
+    resize: vertical;
+    background: rgba(255,255,255,0.85);
+    font-family: Arial, sans-serif;
+}
+
+button {
+    background: #638c59;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 14px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+button:hover {
+    background: #426b42;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #54704f;
+}
+
+a {
+    color: #54834c;
+}
+
+/* DISEÑO PARA CELULARES */
+
+@media(max-width:600px) {
+    header {
+        padding: 70px 15px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    .tarjeta {
+        padding: 19px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>El maravilloso Pericón</h1>
+    <p>Una planta medicinal llena de tradición y naturaleza</p>
+    <p><strong>Santiago Yeche, Estado de México</strong></p>
+</header>
+
+<main class="contenedor">
+
+<!-- NOMBRE CIENTIFICO -->
+
+<section class="tarjeta">
+    <h2>Nombre científico</h2>
+
+    <p class="nombre">Tagetes lucida Cav.</p>
+
+    <p>
+    El pericón, también conocido como hierba anisada
+    o yerbanís, es una planta aromática perteneciente
+    a la familia Asteraceae. Es originaria de México
+    y otras regiones de Centroamérica.
+    </p>
+</section>
+
+<!-- IMAGEN DE LA PLANTA -->
+
+<section class="tarjeta imagen">
+    <h2>Conoce nuestra planta</h2>
+
+    <img
+    src="https://commons.wikimedia.org/wiki/Special:FilePath/Tagetes%20lucida.jpg"
+    alt="Planta medicinal pericón con flores amarillas"
+    onerror="this.style.display='none';
+    document.getElementById('aviso').style.display='block';">
+
+    <p id="aviso" style="display:none;">
+    Imagen no disponible. Puedes agregar una fotografía
+    del pericón de tu comunidad.
+    </p>
+
+    <p>
+    El pericón destaca por sus pequeñas flores amarillas,
+    sus hojas verdes y su agradable aroma parecido al anís.
+    </p>
+</section>
+
+<!-- INTRODUCCION -->
+
+<section class="tarjeta">
+    <h2>Introducción</h2>
+
+    <p>
+    El pericón es una planta que forma parte de la riqueza
+    natural y cultural de México. Desde tiempos antiguos
+    ha sido utilizada en diferentes comunidades como
+    remedio de la medicina tradicional.
+    </p>
+
+    <p>
+    En Santiago Yeche, el conocimiento sobre las plantas
+    medicinales representa una parte importante de las
+    costumbres y tradiciones familiares. Conocer el pericón
+    nos permite valorar la naturaleza y conservar los
+    conocimientos transmitidos por nuestros antepasados.
+    </p>
+</section>
+
+<!-- CARACTERISTICAS -->
+
+<section class="tarjeta">
+    <h2>Características del pericón</h2>
+
+    <ul>
+        <li>Es una planta herbácea y aromática.</li>
+        <li>Pertenece a la familia Asteraceae.</li>
+        <li>Puede alcanzar aproximadamente entre 30 y 95 centímetros.</li>
+        <li>Sus hojas son alargadas, estrechas y de color verde.</li>
+        <li>Sus flores son pequeñas y de color amarillo intenso.</li>
+        <li>Posee un aroma característico parecido al anís.</li>
+        <li>Crece en pastizales, laderas y zonas de cultivo.</li>
+        <li>Se adapta a diferentes condiciones ambientales.</li>
+    </ul>
+</section>
+
+<!-- USOS MEDICINALES -->
+
+<section class="tarjeta">
+    <h2>Usos medicinales tradicionales</h2>
+
+    <p>
+    El pericón ha sido utilizado tradicionalmente
+    en diferentes comunidades para atender algunos
+    malestares. Entre sus usos populares se encuentran:
+    </p>
+
+    <ul>
+        <li>Aliviar molestias estomacales.</li>
+        <li>Apoyar tradicionalmente la digestión.</li>
+        <li>Aliviar cólicos y gases intestinales.</li>
+        <li>Formar parte de remedios tradicionales para
+        molestias relacionadas con el resfriado.</li>
+    </ul>
+
+    <div class="destacado">
+        <strong>Dato importante:</strong>
+        Estos son usos de la medicina tradicional.
+        No significa que su eficacia esté comprobada
+        para todos estos padecimientos ni que sustituya
+        una atención médica.
+    </div>
+</section>
+
+<!-- PREPARACION DE INFUSION -->
+
+<section class="tarjeta">
+    <h2>¿Cómo preparar una infusión de pericón?</h2>
+
+    <p>
+    Tradicionalmente, las hojas y flores del pericón
+    se han empleado para elaborar infusiones.
+    Una infusión consiste en extraer las sustancias
+    aromáticas de una planta mediante agua caliente.
+    </p>
+
+    <h3>Preparación tradicional</h3>
+
+    <ol>
+        <li>Identificar correctamente la planta.</li>
+        <li>Utilizar únicamente material vegetal limpio
+        y correctamente identificado.</li>
+        <li>Calentar agua en un recipiente adecuado.</li>
+        <li>Verter el agua caliente sobre la planta.</li>
+        <li>Dejar reposar y después colar la preparación.</li>
+    </ol>
+
+    <div class="destacado">
+        <strong>Cantidad y dosis recomendada:</strong>
+        No existe una dosis universal de consumo
+        establecida como segura y eficaz en personas.
+        Por ello, no se proporciona una cantidad
+        para beber ni una frecuencia de consumo.
+        Se debe consultar a un profesional de salud.
+    </div>
+
+    <div class="alerta">
+        <strong>Precaución:</strong>
+        No consumas preparaciones medicinales de pericón
+        por cuenta propia. Se requiere especial precaución
+        en niñas, niños, adolescentes, embarazo,
+        enfermedades y uso de medicamentos.
+    </div>
+</section>
+
+<!-- CONCLUSION -->
+
+<section class="tarjeta">
+    <h2>Conclusión</h2>
+
+    <p>
+    El pericón es una planta de gran importancia para
+    la cultura y la medicina tradicional mexicana.
+    Sus características, su aroma y sus flores amarillas
+    la convierten en una especie muy especial.
+    </p>
+
+    <p>
+    Conocer sus usos tradicionales nos ayuda a valorar
+    los conocimientos que se transmiten de generación
+    en generación. También nos recuerda la importancia
+    de cuidar nuestras plantas y utilizar la información
+    sobre ellas de manera responsable.
+    </p>
+
+    <div class="destacado">
+        <strong>
+        Cuidar nuestras plantas es conservar
+        la riqueza natural de nuestra comunidad.
+        </strong>
+    </div>
+</section>
+
+<!-- PREGUNTA PARA LOS VISITANTES -->
+
+<section class="tarjeta">
+    <h2>Queremos conocer tu opinión</h2>
+
+    <p>
+    <strong>
+    ¿Qué más conoces de la planta endémica pericón?
+    </strong>
+    </p>
+
+    <p>
+    Comparte con nosotros tus conocimientos,
+    experiencias, tradiciones o información que
+    conozcas sobre esta maravillosa planta.
+    </p>
+
+    <form onsubmit="enviarRespuesta(event)">
+
+        <textarea
+        id="respuesta"
+        placeholder="Escribe aquí tu respuesta..."
+        required></textarea>
+
+        <button type="submit">
+            Enviar respuesta
+        </button>
+
+    </form>
+
+    <p id="mensaje"></p>
+</section>
+
+<!-- FUENTES DE INFORMACION -->
+
+<section class="tarjeta">
+    <h2>Fuentes de información</h2>
+
+    <ul>
+        <li>
+        <a href="https://www.zaragoza.unam.mx/plantas-medicinales-fesz/pericon/"
+        target="_blank">
+        UNAM: Pericón, plantas medicinales.
+        </a>
+        </li>
+
+        <li>
+        <a href="https://dili.inpi.gob.mx/wp-content/uploads/2024/08/Libro-Tlayeyecolpahtli-plantas_sanadoras-INPI.pdf"
+        target="_blank">
+        INPI: Plantas sanadoras de México.
+        </a>
+        </li>
+
+        <li>
+        <a href="https://tramil.net/es/plant/tagetes-lucida"
+        target="_blank">
+        TRAMIL: Tagetes lucida.
+        </a>
+        </li>
+    </ul>
+</section>
+
+</main>
+
+<!-- PIE DE PAGINA -->
+
+<footer>
+    <p>Cuidemos nuestras plantas medicinales</p>
+    <p>Proyecto escolar | Planta medicinal: Pericón</p>
+    <p>Santiago Yeche, Estado de México</p>
+</footer>
+
+<!-- FUNCION DEL FORMULARIO -->
+
+<script>
+function enviarRespuesta(event) {
+
+    event.preventDefault();
+
+    let respuesta =
+    document.getElementById("respuesta").value;
+
+    document.getElementById("mensaje").innerHTML =
+    "¡Gracias por compartir tus conocimientos sobre el pericón!";
+
+    console.log("Respuesta del visitante:", respuesta);
+
+    document.getElementById("respuesta").value = "";
+}
+</script>
+
+</body>
+  </html>
+  
